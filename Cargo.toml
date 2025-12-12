@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "ring0-sentinel",
+    "ring0-ebpf",
+    "ring0-ui",
+    "ring0-proto",
+]
+resolver = "2"
