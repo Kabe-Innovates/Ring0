@@ -37,7 +37,7 @@ build: build-sentinel build-ui
 # Run the Sentinel (Requires Root)
 run: build-sentinel
 	@echo "Running Sentinel (sudo required)..."
-	RUST_LOG=info sudo ./target/debug/$(SENTINEL_PACKAGE)
+	RUST_LOG=info sudo -E ./target/debug/$(SENTINEL_PACKAGE)
 
 # Clean build artifacts
 clean:
